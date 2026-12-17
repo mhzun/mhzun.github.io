@@ -1,0 +1,28 @@
+# ==== Secrets & credentials — never commit ====
+# 历史教训：v2/dy.txt、v2/sub.txt 曾泄露 VLESS 订阅，勿再提交此类文件
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+secrets.json
+credentials.json
+*subscription*.txt
+dy.txt
+sub.txt
+
+# ==== IDE ====
+.idea/
+.vscode/
+*.iml
+
+# ==== OS ====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==== Logs / build / deps ====
+*.log
+node_modules/
